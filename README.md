@@ -51,8 +51,8 @@ TaskManager/
 ### Installation
 
 ```bash
-git clone https://github.com/asmaaheshamr/task-manager..git
-cd task-manager
+git clone https://github.com/asmaaheshamr/task-manager-api.git
+cd task-manager-api
 npm install
 ```
 
